@@ -6,9 +6,9 @@
     "Ecommerce": {
       "projectType": "application",
       "schematics": {
-          "@schematics/angular:component": {
-            "standalone": true
-          }
+        "@schematics/angular:component": {
+          "standalone": true
+        }
       },
       "root": "",
       "sourceRoot": "src",
@@ -29,16 +29,10 @@
               }
             ],
             "styles": [
-              
               "src/styles.css"
             ],
-            "scripts": [
-            ],
-            "server": "src/main.server.ts",
-            "outputMode": "server",
-            "ssr": {
-              "entry": "src/server.ts"
-            }
+            "scripts": [],
+            "outputMode": "static"
           },
           "configurations": {
             "production": {
